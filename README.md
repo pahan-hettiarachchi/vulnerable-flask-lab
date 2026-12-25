@@ -42,7 +42,8 @@ vulnerable-flask-lab/
 ├── LICENSE
 └── README.md
 ```
-
+git clone https://github.com/pahan-hettiarachchi/vulnerable-flask-lab.git
+cd vulnerable-flask-lab
 ---
 
 ## 🚀 Quick start
@@ -60,7 +61,7 @@ python -m venv venv
 
 pip install -r requirements.txt
 python init_db.py       # creates app/lab.db with seed users + comments
-python app.py           # starts on [http://127.0.0.1:5000](http://127.0.0.1:5000)
+python app.py           # starts on [http://127.0.0.1:5000]
 ```
 
 Leave this running.
